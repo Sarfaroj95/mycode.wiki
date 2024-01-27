@@ -9,7 +9,6 @@ Tutorial: [Youtube](https://youtu.be/iFa9NG2eP7E?list=PLfyWdpsiUiPC7bHmDDDM6gGgf
 3. `custom-add-new-ui` branch for basic add operation in ng state <br/>
 4. `add-up-del-ng-state` is a basic crud operation in ng state add update and delete <br/>
 5. `blog-crud-with-effects` is a basic crud operation with Effect APIs in ng state add update and delete <br/>
-
 * JSON-Server is used for BE purpose then run npm start
 *  Go to src then run start
     
