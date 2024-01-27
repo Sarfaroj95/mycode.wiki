@@ -1,4 +1,2 @@
 [Home](https://github.com/Sarfaroj95/mycode/wiki)
-# Home
-# About
-# Contact
+[Page Edit](https://github.com/Sarfaroj95/mycode/wiki/Home/_edit)
